@@ -1,0 +1,12 @@
+public class Main {
+    
+    static int tambah(int a, int b) {
+        int hasil = a + b;
+        return hasil;
+    }
+
+    public static void main(String[] args) {
+        int x = tambah(5, 3);  
+        System.out.println("Hasil: " + x);  
+    }
+}
