@@ -1,0 +1,10 @@
+public class Main {
+    public static String nama(String a) {
+        return a ;
+    }
+
+    public static void main(String[] args) {
+        String nama = nama("Akbar");
+        System.out.println("Nama: " + nama);
+    }
+}
