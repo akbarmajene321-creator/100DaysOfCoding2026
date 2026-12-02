@@ -1,0 +1,11 @@
+public class Main {
+    public static void main(String[] args) {
+        double[] nilai = {3.3,4.5,6.7,-1.3,-5.5,-4.7};
+        
+        System.out.println("Nilai\tceil\tfloor\tround");
+        
+        for (double n : nilai) {
+            System.out.println(n +"\t"+ Math.ceil(n) +"\t" +Math.floor(n) + "\t"+ Math.round(n));
+          }
+      }
+}
