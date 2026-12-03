@@ -1,0 +1,9 @@
+public class Main{
+    
+    static void cetakSalam() {
+        System.out.println("Halo, Nama saya Akbar");
+    }
+    public static void main(String[] args) {
+        cetakSalam();
+    }
+}
