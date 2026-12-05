@@ -1,0 +1,26 @@
+import java.util.Scanner;
+public class Main {
+
+    static double tambah(double a, double b) { return a + b; }
+    static double kurang(double a, double b) { return a- b; }
+    static double kali(double a, double b)   { return a * b; }
+    static double bagi(double a, double b)   {
+        if (b== 0) { System.out.println("Error: pembagi 0!"); return 0; }
+        return a /b;
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("Bilangan 1: ");
+        double a = input.nextDouble();
+        System.out.print("Bilangan 2: ");
+        double b = input.nextDouble();
+
+        System.out.println("\n=== HASIL ===");
+        System.out.println("Tambah : " +tambah(a, b));
+        System.out.println("Kurang : "+ kurang(a, b));
+        System.out.println("Kali   : "+ kali(a, b));
+        System.out.println("Bagi   : " + bagi(a, b));
+        input.close();
+    }
+}
