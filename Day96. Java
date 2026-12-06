@@ -1,0 +1,14 @@
+public class Main {
+    
+    public static int hitungLuas(int sisi) {
+        int luas = sisi * sisi;
+        return luas;
+    }
+
+    public static void main(String[] args) {
+        int a = 5;
+        int b = hitungLuas(a);
+        System.out.println("Luas persegi = " + b);
+        
+    }
+}
